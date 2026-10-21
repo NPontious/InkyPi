@@ -1,7 +1,7 @@
 {
     "name": "InkyPi Development",
     "display_type": "photoframe",
-    "remote_client_ip": "10.218.170.123",
+    "remote_client_ip": "192.168.101.65",
     "resolution": [
         1600,
         1200
@@ -39,15 +39,15 @@
                 "current_plugin_index": null
             }
         ],
-        "active_playlist": null
+        "active_playlist": "Default"
     },
     "refresh_info": {
-        "refresh_time": "2026-10-06T00:02:34.824640+00:00",
-        "image_hash": "dbb6d01fb778dbba2b900716b2352cf93c32a530aa6bb407809f27c7c73513b6",
+        "refresh_time": "2026-10-06T02:37:10.808513+00:00",
+        "image_hash": "c3fa4897fd8fbbb9477d5e685f0eb80ee529f9bb6e762d9b5ec95c3fbb7bb913",
         "refresh_type": "Manual Update",
-        "plugin_id": "comic",
-        "remote_client_last_seen": "2026-10-06T00:08:53.582097+00:00",
-        "remote_client_battery_percent": 74,
-        "remote_client_ip": "10.218.170.123"
+        "plugin_id": "wpotd",
+        "remote_client_last_seen": "2026-10-06T12:00:07.924226+00:00",
+        "remote_client_battery_percent": 34,
+        "remote_client_ip": "192.168.101.65"
     }
 }
